@@ -1,0 +1,10 @@
+Halo 	/uE000
+Dev 	/uE001
+Mod 	/uE002
+TBD 	/uE003
+TBD 	/uE004
+TBD 	/uE005
+TBD 	/uE006
+TBD 	/uE007
+TBD 	/uE008
+Player 	/uE009

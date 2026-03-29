@@ -1,0 +1,69 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+	{
+        "when": "Crown Base",
+        "model": {
+          "type": "minecraft:model",
+          "model": "crowns:item/crown_base"
+        }
+      },
+{
+        "when": "⚔ The Authorian Crown ⚔",
+        "model": {
+          "type": "minecraft:model",
+          "model": "crowns:item/crown_palios"
+        }
+      },
+{
+        "when": "✧.˚･༓⚝ The Verdantian Crown ⚝༓˚.✧",
+        "model": {
+          "type": "minecraft:model",
+          "model": "crowns:item/crown_ambria"
+        }
+      },
+{
+        "when": "꧁⎝༺ The Antbrian Crown ༻⎠꧂",
+        "model": {
+          "type": "minecraft:model",
+          "model": "crowns:item/crown_ant"
+        }
+      },
+{
+        "when": "Crown Of Ambria",
+        "model": {
+          "type": "minecraft:model",
+          "model": "crowns:item/crown_ambria"
+        }
+      },
+{
+        "when": "☠ The Forgotten Crown ☠",
+        "model": {
+          "type": "minecraft:model",
+          "model": "crowns:item/sickle_crown"
+        }
+      },
+{
+        "when": "Crown Of Palios",
+        "model": {
+          "type": "minecraft:model",
+          "model": "crowns:item/crown_palios"
+        }
+      },
+{
+        "when": "Crown Of Gree",
+        "model": {
+          "type": "minecraft:model",
+          "model": "crowns:item/crown_gree"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/carved_pumpkin"
+    }
+  }
+}

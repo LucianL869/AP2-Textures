@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "pack_format": 75,
+    "description": "By Lucianl869 | For the AfterParty 2 server",
+	"min_format": [75],
+	"max_format": [85, 0]
+  }
+}
